@@ -4,7 +4,7 @@
 
 ### Information Systems Student | Aspiring Full Stack Web Developer | Aspiring Android Developer
 
-I'm an Information Systems student who enjoys building digital solutions that solve real-world problems. I have experience developing web applications using Laravel and creating Android applications with Java. I am passionate about software development, UI/UX design, and continuously learning new technologies.
+I'm an Information Systems student with an interest in software development and technology. I enjoy building web and mobile applications using technologies such as Laravel, Java, and Kotlin. Through academic and personal projects, I continue to develop my skills in application development, database management, UI/UX design, and IoT solutions. I'm always eager to explore new technologies and create practical digital solutions.
 
 ---
 
@@ -12,7 +12,7 @@ I'm an Information Systems student who enjoys building digital solutions that so
 
 * 🎓 Information Systems Student
 * 💻 Interested in Full Stack Web Development
-* 📱 Android Application Developer (Java)
+* 📱 Android Application Developer (Java & Kotlin)
 * 🎨 Passionate about UI/UX Design
 * 🌱 Currently learning modern web technologies
 * 🎯 Goal: Build impactful digital products that improve everyday life
@@ -21,9 +21,9 @@ I'm an Information Systems student who enjoys building digital solutions that so
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### Development Languages
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,java,php&theme=dark)
+![My Skills](https://skillicons.dev/icons?i=html,css,js,python,php,java,kotlin&theme=dark)
 
 ### Frameworks & Libraries
 
@@ -31,11 +31,11 @@ I'm an Information Systems student who enjoys building digital solutions that so
 
 ### Mobile Development
 
-![My Skills](https://skillicons.dev/icons?i=androidstudio,java&theme=dark)
+![My Skills](https://skillicons.dev/icons?i=androidstudio,java,kotlin&theme=dark)
 
 ### Database
 
-![My Skills](https://skillicons.dev/icons?i=mysql,sqlite&theme=dark)
+![My Skills](https://skillicons.dev/icons?i=mysql,sqlite,firebase&theme=dark)
 
 ### Tools
 
@@ -45,74 +45,89 @@ I'm an Information Systems student who enjoys building digital solutions that so
 
 ## 📂 Featured Projects
 
-### 🍽️ DineReserve
+### 🐟 SmartPond – Smart Fish Pond Monitoring System
+An IoT-based smart fish pond monitoring and control system designed to improve fish farming management through renewable wind energy, automated feeding, and real-time monitoring.
 
-A restaurant reservation system developed with Laravel that streamlines table booking and restaurant management.
-
-**Repository:**
-🔗 https://github.com/Antonius898/dinereserve
+**Repository:**  
+🔗 [SmartPondApp](https://github.com/vicenzomoy/SmartPondApp)
 
 **Features**
-
-* User Authentication
-* Restaurant Management
-* Table Reservation
-* Reservation History
-* Responsive Dashboard
+- Wind Turbine-Based Energy System
+- Real-Time Water Quality Monitoring
+- Temperature, Turbidity, and Water Level Sensors
+- Automatic Fish Feeder
+- Remote Monitoring and Manual Control
+- Energy and Battery Monitoring
 
 **Tech Stack**
-
-* Laravel
-* Blade
-* MySQL
-* Bootstrap
-* Tailwind CSS
+- Kotlin
+- Android Studio
+- ESP32
+- Internet of Things (IoT)
+- Firebase
 
 ---
 
 ### 🐾 PetCare App
+An Android application developed to simplify pet care services, providing convenient access to pet management, hotel bookings, and grooming reservations.
 
-An Android application designed to simplify pet care services, including hotel bookings and grooming reservations.
-
-**Repository:**
-🔗 https://github.com/vicenzomoy/PetCareApp
+**Repository:**  
+🔗 [PetCareApp](https://github.com/vicenzomoy/PetCareApp)
 
 **Features**
-
-* Pet Profile Management
-* Pet Hotel Booking
-* Grooming Reservation
-* Room Database Integration
+- Pet Profile Management
+- Pet Hotel Booking
+- Grooming Reservation
+- Room Database Integration
 
 **Tech Stack**
+- Java
+- Android Studio
+- SQLite
+- Room Database
 
-* Java
-* Android Studio
-* SQLite
-* Room Database
+---
+
+### 🍽️ DineReserve
+A web-based restaurant reservation system developed to simplify table booking and restaurant management through an intuitive and responsive platform.
+
+**Repository:**  
+🔗 [DineReserve](https://github.com/Antonius898/DineReserve)
+
+**Features**
+- User Authentication
+- Restaurant Management
+- Table Reservation
+- Reservation History
+- Responsive Dashboard
+
+**Tech Stack**
+- Laravel
+- PHP
+- Blade
+- MySQL
+- Bootstrap
 
 ---
 
 ### 💰 SI UMKM
+A web-based financial management system designed to help users manage financial transactions, monitor cash flow, and generate financial reports.
 
-A simple financial management system for small and medium-sized businesses (SMEs) to record income, expenses, and generate financial reports.
-
-**Repository:**
-🔗 https://github.com/Antonius898/siumkm
+**Repository:**  
+🔗 [SI UMKM](https://github.com/Antonius898/siumkm)
 
 **Features**
-
-* Income & Expense Management
-* Financial Reports
-* Dashboard
-* User Authentication
+- Income & Expense Management
+- Financial Reports
+- Financial Dashboard
+- Transaction Management
+- User Authentication
 
 **Tech Stack**
-
-* Laravel
-* Blade
-* MySQL
-* Bootstrap
+- Laravel
+- PHP
+- MySQL
+- Bootstrap
 
 
 ---
