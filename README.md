@@ -1,6 +1,6 @@
 # 👋 Hello!, I'm Antonius Tanoto
 
-![Antonius Tanoto](img/github-header-banner.png)
+![Antonius Tanoto](img/github-header.png)
 
 ### Information Systems Student | Aspiring Full Stack Web Developer | Aspiring Android Developer
 
